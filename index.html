@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <!-- =====================================================
+       META BÁSICO
+  ===================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Título SEO optimizado para búsquedas de pescado fresco Al Hoceïma -->
+  <title>ESER-MAN | Proveedor de Pescado Fresco Premium — Al Hoceïma → Fez, Meknès, Oujda</title>
+
+  <!-- =====================================================
+       META SEO — Aparecer en búsquedas relevantes
+  ===================================================== -->
+  <meta name="description"
+        content="ESER-MAN — Proveedor mayorista de pescado fresco desde Al Hoceïma. Pulpo, calamar, sardina y más para restaurantes de Fez, Meknès, Oujda y Taza. Entrega en &lt;24 h, cadena de frío garantizada. Pide por WhatsApp.">
+
+  <!-- Palabras clave estratégicas para el mercado marroquí -->
+  <meta name="keywords"
+        content="pescado fresco Al Hoceïma, proveedor pescado Fes, proveedor pescado Meknes, pulpo Al Hoceïma, calamar mediterráneo Marruecos, sardina Al Hoceïma, poisson frais Al Hoceima, fournisseur poisson Fes, eserman, ESER-MAN, logística pescado Marruecos, marisco mayorista Marruecos">
+
+  <meta name="author"    content="ESER-MAN Al Hoceïma">
+  <meta name="robots"    content="index, follow">
+  <meta name="language"  content="es">
+  <meta name="geo.region"        content="MA-05">      <!-- Tanger-Tetouan-Al Hoceima -->
+  <meta name="geo.placename"     content="Al Hoceïma, Marruecos">
+  <meta name="geo.position"      content="35.2467;-3.9270">
+  <meta name="ICBM"              content="35.2467, -3.9270">
+  <link rel="canonical"          href="https://www.eserman.ma/">
+
+  <!-- =====================================================
+       OPEN GRAPH (Facebook, WhatsApp, LinkedIn)
+  ===================================================== -->
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://www.eserman.ma/">
+  <meta property="og:title"       content="ESER-MAN | Pescado Fresco Premium desde Al Hoceïma">
+  <meta property="og:description" content="Pulpo, calamar y sardina mediterráneos entregados en &lt;24 h a restaurantes de Fez, Meknès, Oujda y Taza. Cadena de frío certificada.">
+  <meta property="og:image"       content="https://www.eserman.ma/assets/img/og-image.jpg">
+  <meta property="og:locale"      content="es_MA">
+  <meta property="og:site_name"   content="ESER-MAN Al Hoceïma">
+
+  <!-- =====================================================
+       TWITTER CARD
+  ===================================================== -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="ESER-MAN | Pescado Fresco Premium Al Hoceïma">
+  <meta name="twitter:description" content="Proveedor mayorista de pescado fresco desde Al Hoceïma. Entrega en &lt;24 h a Fez, Meknès, Oujda y Taza.">
+  <meta name="twitter:image"       content="https://www.eserman.ma/assets/img/og-image.jpg">
+
+  <!-- =====================================================
+       SCHEMA.ORG — Datos estructurados para Google
+  ===================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "ESER-MAN Al Hoceïma",
+    "description": "Proveedor mayorista de pescado fresco desde Al Hoceïma hacia restaurantes premium de Marruecos",
+    "url": "https://www.eserman.ma",
+    "telephone": "+212600000000",
+    "email": "contact@eserman.ma",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Al Hoceïma",
+      "addressCountry": "MA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "35.2467",
+      "longitude": "-3.9270"
+    },
+    "openingHours": "Mo-Sa 06:00-20:00",
+    "servesCuisine": "Mariscos y Pescados",
+    "areaServed": ["Fez", "Meknès", "Oujda", "Taza", "Al Hoceïma"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Pescado Fresco Premium",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Pulpo Fresco Al Hoceïma" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Calamar Premium Mediterráneo" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Sardina Selecta Al Hoceïma" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- =====================================================
+       FAVICON (placeholder hasta tener icono propio)
+  ===================================================== -->
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>">
+
+  <!-- =====================================================
+       FUENTES — Google Fonts
+  ===================================================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+  <!-- =====================================================
+       TAILWIND CSS (CDN) + CONFIGURACIÓN DE TEMA
+  ===================================================== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Extender Tailwind con la paleta de ESER-MAN
+    // Los colores coinciden con las variables CSS en styles.css
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            // Azul marino principal
+            ocean: {
+              DEFAULT: '#0066CC',
+              light:   '#4A90D9',
+              dark:    '#004C99',
+            },
+            // Cian / agua mediterránea
+            turquoise: {
+              DEFAULT: '#00CED1',
+              light:   '#5EDEE0',
+              dark:    '#009A9C',
+            },
+            // Rojo de la capa — acento héroe
+            cape: {
+              DEFAULT: '#E63946',
+              light:   '#F06B75',
+              dark:    '#B82D38',
+            },
+            // Dorado amazigh
+            gold: {
+              DEFAULT: '#FFD700',
+              light:   '#FFE44D',
+              dark:    '#CCAC00',
+            },
+            // Arena del Rif
+            sand: {
+              DEFAULT: '#F5F5DC',
+              light:   '#FAFAD2',
+              dark:    '#D4D4A8',
+            },
+          },
+          fontFamily: {
+            sans:    ['Inter', 'sans-serif'],
+            display: ['Poppins', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- =====================================================
+       LUCIDE ICONS
+  ===================================================== -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <!-- =====================================================
+       ESTILOS PROPIOS
+  ===================================================== -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+<!-- =======================================================
+     NAVBAR
+======================================================= -->
+<nav id="navbar"
+     class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent"
+     role="navigation"
+     aria-label="Navegación principal">
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16">
+    <div class="flex items-center justify-between h-16 lg:h-20">
+
+      <!-- Logo -->
+      <a href="#inicio" class="flex items-center gap-2 group" aria-label="Inicio ESER-MAN">
+        <div class="w-10 h-10 lg:w-12 lg:h-12 bg-white rounded-full flex items-center justify-center shadow-lg">
+          <i data-lucide="fish" class="w-6 h-6 lg:w-8 lg:h-8 text-ocean"></i>
+        </div>
+        <span class="logo-text font-display font-bold text-lg lg:text-xl text-white transition-colors">
+          ESER<span class="text-cape">-</span>MAN
+        </span>
+      </a>
+
+      <!-- Menú desktop -->
+      <div class="hidden lg:flex items-center gap-8" role="menubar">
+        <a href="#inicio"        class="nav-link text-white/90 hover:text-cape transition-colors font-medium text-sm" role="menuitem">Inicio</a>
+        <a href="#nosotros"      class="nav-link text-white/90 hover:text-cape transition-colors font-medium text-sm" role="menuitem">Nosotros</a>
+        <a href="#certificaciones" class="nav-link text-white/90 hover:text-cape transition-colors font-medium text-sm" role="menuitem">Certificaciones</a>
+        <a href="#productos"     class="nav-link text-white/90 hover:text-cape transition-colors font-medium text-sm" role="menuitem">Productos</a>
+        <a href="#proceso"       class="nav-link text-white/90 hover:text-cape transition-colors font-medium text-sm" role="menuitem">Proceso</a>
+        <a href="#contacto"      class="nav-link text-white/90 hover:text-cape transition-colors font-medium text-sm" role="menuitem">Contacto</a>
+      </div>
+
+      <!-- CTA + Menú móvil -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/212600000000"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="hidden lg:flex btn-primary items-center gap-2 text-sm">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          WhatsApp
+        </a>
+        <button id="mobileMenuBtn"
+                class="lg:hidden text-white p-2"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="mobileMenu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menú móvil desplegable -->
+  <div id="mobileMenu"
+       class="lg:hidden hidden bg-white rounded-2xl shadow-xl mx-4 mt-2 p-4"
+       role="menu">
+    <div class="flex flex-col gap-1">
+      <a href="#inicio"          class="px-4 py-3 text-gray-700 hover:bg-ocean/10 hover:text-ocean rounded-lg font-medium" role="menuitem">Inicio</a>
+      <a href="#nosotros"        class="px-4 py-3 text-gray-700 hover:bg-ocean/10 hover:text-ocean rounded-lg font-medium" role="menuitem">Nosotros</a>
+      <a href="#certificaciones" class="px-4 py-3 text-gray-700 hover:bg-ocean/10 hover:text-ocean rounded-lg font-medium" role="menuitem">Certificaciones</a>
+      <a href="#productos"       class="px-4 py-3 text-gray-700 hover:bg-ocean/10 hover:text-ocean rounded-lg font-medium" role="menuitem">Productos</a>
+      <a href="#proceso"         class="px-4 py-3 text-gray-700 hover:bg-ocean/10 hover:text-ocean rounded-lg font-medium" role="menuitem">Proceso</a>
+      <a href="#contacto"        class="px-4 py-3 text-gray-700 hover:bg-ocean/10 hover:text-ocean rounded-lg font-medium" role="menuitem">Contacto</a>
+      <a href="https://wa.me/212600000000"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn-primary flex items-center justify-center gap-2 mt-2">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- =======================================================
+     HERO SECTION
+======================================================= -->
+<section id="inicio"
+         class="relative min-h-screen flex items-center overflow-hidden"
+         aria-labelledby="hero-title">
+
+  <!-- Fondo con gradiente y patrón amazigh -->
+  <div class="absolute inset-0 bg-gradient-hero">
+    <div class="absolute inset-0 amazigh-pattern opacity-30" aria-hidden="true"></div>
+  </div>
+
+  <div class="relative z-10 px-4 sm:px-6 lg:px-8 xl:px-16 w-full pt-20">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+        <!-- Contenido izquierdo -->
+        <div class="text-white space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+            <i data-lucide="map-pin" class="w-4 h-4 text-gold" aria-hidden="true"></i>
+            <span class="text-sm font-medium">Desde Al Hoceïma hasta tu restaurante</span>
+          </div>
+
+          <h1 id="hero-title"
+              class="hero-title font-display font-bold text-4xl sm:text-5xl lg:text-6xl xl:text-7xl leading-tight">
+            El <span class="text-gold">Súper Héroe</span><br>
+            del <span class="text-turquoise-light">Pescado Fresco</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-white/90 max-w-xl leading-relaxed">
+            ESER-MAN llega directamente desde el puerto de Al Hoceïma para llevar el
+            <strong class="text-gold"> pulpo, calamar y sardina</strong>
+            más fresco a los restaurantes premium de Fez, Meknès, Oujda y Taza.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#productos" class="btn-primary flex items-center justify-center gap-2 text-base">
+              Ver Productos
+              <i data-lucide="arrow-right" class="w-5 h-5" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/212600000000"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold px-6 py-3 rounded-lg transition-all border border-white/30 flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+              Pedir por WhatsApp
+            </a>
+          </div>
+
+          <!-- Estadísticas rápidas -->
+          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/20" aria-label="Estadísticas clave">
+            <div class="text-center sm:text-left">
+              <div class="flex items-center gap-2 justify-center sm:justify-start">
+                <i data-lucide="clock" class="w-5 h-5 text-turquoise" aria-hidden="true"></i>
+                <span class="text-2xl sm:text-3xl font-bold">24h</span>
+              </div>
+              <p class="text-sm text-white/70 mt-1">De puerta a puerta</p>
+            </div>
+            <div class="text-center sm:text-left">
+              <div class="flex items-center gap-2 justify-center sm:justify-start">
+                <i data-lucide="award" class="w-5 h-5 text-gold" aria-hidden="true"></i>
+                <span class="text-2xl sm:text-3xl font-bold">100%</span>
+              </div>
+              <p class="text-sm text-white/70 mt-1">Frescura garantizada</p>
+            </div>
+            <div class="text-center sm:text-left">
+              <div class="flex items-center gap-2 justify-center sm:justify-start">
+                <i data-lucide="map-pin" class="w-5 h-5 text-cape" aria-hidden="true"></i>
+                <span class="text-2xl sm:text-3xl font-bold">4+</span>
+              </div>
+              <p class="text-sm text-white/70 mt-1">Ciudades servidas</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contenido derecho — logo animado -->
+        <div class="hidden lg:flex justify-center items-center" aria-hidden="true">
+          <div class="relative">
+            <div class="absolute inset-0 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
+            <div class="relative w-80 h-80 xl:w-96 xl:h-96 bg-white/10 backdrop-blur-sm rounded-full flex items-center justify-center animate-float border-4 border-white/20">
+              <i data-lucide="fish" class="w-40 h-40 xl:w-48 xl:h-48 text-white"></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Separador de ola -->
+  <div class="absolute bottom-0 left-0 right-0" aria-hidden="true">
+    <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 120L60 110C120 100 240 80 360 70C480 60 600 60 720 65C840 70 960 80 1080 85C1200 90 1320 90 1380 90L1440 90V120H0Z" fill="white"/>
+    </svg>
+  </div>
+</section>
+
+
+<!-- =======================================================
+     SOBRE NOSOTROS
+======================================================= -->
+<section id="nosotros" class="py-20 lg:py-32 bg-white relative overflow-hidden"
+         aria-labelledby="nosotros-title">
+
+  <div class="absolute top-0 right-0 w-96 h-96 bg-turquoise/5 rounded-full blur-3xl" aria-hidden="true"></div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 bg-ocean/5 rounded-full blur-3xl" aria-hidden="true"></div>
+
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16 relative z-10">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="inline-block text-cape font-semibold text-sm uppercase tracking-wider mb-4">Nuestra Historia</span>
+        <h2 id="nosotros-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-6">
+          Tradición Bereber,
+          <span class="text-gradient"> Calidad Premium</span>
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+        <!-- Imagen del puerto -->
+        <div class="relative">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+            <img src="https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?w=800&h=600&fit=crop"
+                 alt="Puerto de Al Hoceïma — origen de ESER-MAN"
+                 loading="lazy"
+                 class="w-full h-80 lg:h-96 object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-ocean-dark/60 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <p class="text-white font-display font-bold text-xl">Puerto de Al Hoceïma</p>
+              <p class="text-white/80 text-sm">Nuestro origen, nuestra identidad</p>
+            </div>
+          </div>
+          <div class="absolute -bottom-6 -right-6 bg-white rounded-xl shadow-xl p-4 flex items-center gap-3">
+            <div class="w-12 h-12 bg-gold/20 rounded-full flex items-center justify-center">
+              <i data-lucide="star" class="w-6 h-6 text-gold" aria-hidden="true"></i>
+            </div>
+            <div>
+              <p class="font-bold text-gray-900">Premium</p>
+              <p class="text-sm text-gray-500">Calidad certificada</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Texto de presentación -->
+        <div class="space-y-6">
+          <h3 class="font-display font-bold text-2xl text-gray-900">¿Por qué elegir ESER-MAN?</h3>
+          <p class="text-gray-600 leading-relaxed">
+            Nuestro nombre proviene del rifeño <strong>"Eserman"</strong>, que significa <em>pescado</em>,
+            simple y transparente, honrando nuestras raíces y llevando el mejor producto del
+            Mediterráneo a los restaurantes más exigentes de Marruecos para representar la
+            mejor calidad de nuestra ciudad, <strong>Al Hoceïma</strong>.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            Somos más que un proveedor de pescado. Somos guardianes de una tradición pesquera
+            milenaria, combinando la sabiduría amazigh con la logística moderna.
+          </p>
+          <div class="bg-sand/50 border-l-4 border-gold p-4 rounded-r-lg">
+            <p class="text-sm text-gray-700 italic">
+              <span class="font-semibold">Dato cultural:</span> El símbolo ⵣ (Yaz)
+              representa la libertad en la cultura amazigh.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid de características -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" role="list" aria-label="Ventajas de ESER-MAN">
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover" role="listitem">
+          <div class="bg-ocean w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="anchor" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h4 class="font-display font-bold text-lg text-gray-900 mb-2">Origen Auténtico</h4>
+          <p class="text-gray-600 text-sm">Directamente del puerto de Al Hoceïma, corazón pesquero del Rif.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover" role="listitem">
+          <div class="bg-turquoise w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="thermometer" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h4 class="font-display font-bold text-lg text-gray-900 mb-2">Cadena de Frío</h4>
+          <p class="text-gray-600 text-sm">Transporte refrigerado 0–4 °C que mantiene la máxima frescura.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover" role="listitem">
+          <div class="bg-cape w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="truck" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h4 class="font-display font-bold text-lg text-gray-900 mb-2">Entrega Rápida</h4>
+          <p class="text-gray-600 text-sm">Llegamos a Fez, Meknès, Oujda y Taza en menos de 24 h.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover" role="listitem">
+          <div class="bg-gold w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="users" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h4 class="font-display font-bold text-lg text-gray-900 mb-2">Atención B2B</h4>
+          <p class="text-gray-600 text-sm">Servicio dedicado a restaurantes y pescaderías premium.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =======================================================
+     CERTIFICACIONES
+======================================================= -->
+<section id="certificaciones"
+         class="py-20 lg:py-32 bg-gradient-to-b from-white to-sand/30 relative overflow-hidden"
+         aria-labelledby="certs-title">
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16 relative z-10">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="inline-flex items-center gap-2 text-green-600 font-semibold text-sm uppercase tracking-wider mb-4">
+          <i data-lucide="shield-check" class="w-5 h-5" aria-hidden="true"></i>
+          Garantía de Calidad
+        </span>
+        <h2 id="certs-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-6">
+          Certificados y
+          <span class="text-gradient"> Homologaciones 2026</span>
+        </h2>
+      </div>
+
+      <!-- Banner estadísticas -->
+      <div class="bg-gradient-ocean rounded-2xl p-8 mb-16" role="region" aria-label="Estadísticas de calidad">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+          <div>
+            <p class="text-3xl lg:text-4xl font-bold text-gold mb-1">100%</p>
+            <p class="text-white/80 text-sm">Producto trazable</p>
+          </div>
+          <div>
+            <p class="text-3xl lg:text-4xl font-bold text-gold mb-1">0–4°C</p>
+            <p class="text-white/80 text-sm">Temperatura constante</p>
+          </div>
+          <div>
+            <p class="text-3xl lg:text-4xl font-bold text-gold mb-1">&lt;24h</p>
+            <p class="text-white/80 text-sm">De puerto a cocina</p>
+          </div>
+          <div>
+            <p class="text-3xl lg:text-4xl font-bold text-gold mb-1">50+</p>
+            <p class="text-white/80 text-sm">Restaurantes confían</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid de certificaciones -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover">
+          <div class="bg-green-500 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Certificación Sanitaria 2026</h3>
+          <p class="text-gray-600 text-sm">Homologado por las autoridades sanitarias marroquíes.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover">
+          <div class="bg-blue-500 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="award" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">ISO 22000:2026</h3>
+          <p class="text-gray-600 text-sm">Sistema de gestión de inocuidad alimentaria certificado.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover">
+          <div class="bg-purple-500 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="check-circle" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">HACCP Certificado</h3>
+          <p class="text-gray-600 text-sm">Análisis de peligros y puntos críticos de control.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover">
+          <div class="bg-orange-500 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="file-check" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Registro Sanitario</h3>
+          <p class="text-gray-600 text-sm">Inscrito en el registro oficial de establecimientos pesqueros.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover">
+          <div class="bg-cyan-500 w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="scan-line" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Traceabilidad Garantizada</h3>
+          <p class="text-gray-600 text-sm">Rastreo completo desde el barco hasta la entrega.</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover">
+          <div class="bg-gold w-14 h-14 rounded-xl flex items-center justify-center mb-4">
+            <i data-lucide="badge-check" class="w-7 h-7 text-white" aria-hidden="true"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Calidad Premium</h3>
+          <p class="text-gray-600 text-sm">Solo el 15 % de la captura cumple nuestros estándares.</p>
+        </div>
+      </div>
+
+      <!-- Promesa de calidad -->
+      <div class="mt-12 bg-green-50 border border-green-200 rounded-2xl p-8">
+        <div class="flex flex-col md:flex-row items-center gap-6">
+          <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
+            <i data-lucide="badge-check" class="w-10 h-10 text-white" aria-hidden="true"></i>
+          </div>
+          <div class="text-center md:text-left">
+            <h3 class="font-display font-bold text-xl text-gray-900 mb-2">Nuestro Compromiso de Calidad</h3>
+            <p class="text-gray-600">
+              Si no estás 100 % satisfecho, te reembolsamos el importe.
+              <span class="font-semibold text-green-600">Garantía ESER-MAN.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =======================================================
+     PRODUCTOS
+======================================================= -->
+<section id="productos"
+         class="py-20 lg:py-32 bg-gradient-to-b from-sand/30 to-white relative"
+         aria-labelledby="productos-title">
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16 relative z-10">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="inline-block text-cape font-semibold text-sm uppercase tracking-wider mb-4">Nuestro Catálogo</span>
+        <h2 id="productos-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-4">
+          Productos del
+          <span class="text-gradient"> Mediterráneo</span>
+        </h2>
+        <!-- Indicador de envío gratis -->
+        <div class="inline-flex items-center gap-2 bg-green-50 border border-green-200 text-green-700 px-4 py-2 rounded-full text-sm font-medium">
+          <i data-lucide="truck" class="w-4 h-4" aria-hidden="true"></i>
+          Envío GRATIS en pedidos ≥ 500 DH
+        </div>
+      </div>
+
+      <!--
+        Grid de productos — generado dinámicamente por cart.js
+        al llamar renderProducts() en DOMContentLoaded
+      -->
+      <div id="productsGrid"
+           class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+           aria-label="Catálogo de productos ESER-MAN"
+           role="list">
+        <!-- Los productos se insertan aquí por JavaScript -->
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =======================================================
+     PROCESO
+======================================================= -->
+<section id="proceso"
+         class="py-20 lg:py-32 bg-white relative overflow-hidden"
+         aria-labelledby="proceso-title">
+  <div class="absolute inset-0 amazigh-pattern opacity-5" aria-hidden="true"></div>
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16 relative z-10">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="inline-block text-cape font-semibold text-sm uppercase tracking-wider mb-4">Nuestro Proceso</span>
+        <h2 id="proceso-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-6">
+          De la Costa a tu
+          <span class="text-gradient"> Restaurante</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <article class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden card-hover">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?w=400&h=300&fit=crop"
+                 alt="Pescadores en Al Hoceïma al amanecer"
+                 loading="lazy"
+                 class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="bg-ocean w-14 h-14 rounded-xl flex items-center justify-center mb-4 -mt-12 relative z-10 shadow-lg">
+              <i data-lucide="ship" class="w-7 h-7 text-white" aria-hidden="true"></i>
+            </div>
+            <span class="text-4xl font-bold text-gray-200" aria-hidden="true">01</span>
+            <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Captura en Al Hoceïma</h3>
+            <p class="text-gray-600 text-sm">Pescadores locales capturan el producto fresco cada madrugada.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden card-hover">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1584269600519-112d071b35e6?w=400&h=300&fit=crop"
+                 alt="Sistema de refrigeración en planta"
+                 loading="lazy"
+                 class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="bg-turquoise w-14 h-14 rounded-xl flex items-center justify-center mb-4 -mt-12 relative z-10 shadow-lg">
+              <i data-lucide="snowflake" class="w-7 h-7 text-white" aria-hidden="true"></i>
+            </div>
+            <span class="text-4xl font-bold text-gray-200" aria-hidden="true">02</span>
+            <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Refrigeración Inmediata</h3>
+            <p class="text-gray-600 text-sm">El pescado se refrigera a 0–4 °C para preservar la frescura.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden card-hover">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=400&h=300&fit=crop"
+                 alt="Camión frigorífico en carretera"
+                 loading="lazy"
+                 class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="bg-cape w-14 h-14 rounded-xl flex items-center justify-center mb-4 -mt-12 relative z-10 shadow-lg">
+              <i data-lucide="truck" class="w-7 h-7 text-white" aria-hidden="true"></i>
+            </div>
+            <span class="text-4xl font-bold text-gray-200" aria-hidden="true">03</span>
+            <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Transporte Directo</h3>
+            <p class="text-gray-600 text-sm">Nuestra flota refrigerada transporta directamente a tu ciudad.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden card-hover">
+          <div class="h-40 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&h=300&fit=crop"
+                 alt="Chef recibiendo producto fresco"
+                 loading="lazy"
+                 class="w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="bg-gold w-14 h-14 rounded-xl flex items-center justify-center mb-4 -mt-12 relative z-10 shadow-lg">
+              <i data-lucide="chef-hat" class="w-7 h-7 text-white" aria-hidden="true"></i>
+            </div>
+            <span class="text-4xl font-bold text-gray-200" aria-hidden="true">04</span>
+            <h3 class="font-display font-bold text-lg text-gray-900 mb-2">Entrega en tu Cocina</h3>
+            <p class="text-gray-600 text-sm">Llegamos con el producto fresco listo para cocinar.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =======================================================
+     CONTACTO
+======================================================= -->
+<section id="contacto"
+         class="py-20 lg:py-32 bg-gradient-to-b from-white to-sand/30 relative overflow-hidden"
+         aria-labelledby="contacto-title">
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16 relative z-10">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="inline-block text-cape font-semibold text-sm uppercase tracking-wider mb-4">Contacto</span>
+        <h2 id="contacto-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-6">
+          ¿Listo para recibir el
+          <span class="text-gradient"> Mejor Pescado?</span>
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-12">
+
+        <!-- Info de contacto -->
+        <div class="space-y-8">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <a href="https://wa.me/212600000000"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover group">
+              <div class="bg-green-500 w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <i data-lucide="phone" class="w-6 h-6 text-white" aria-hidden="true"></i>
+              </div>
+              <p class="text-sm text-gray-500 mb-1">Teléfono / WhatsApp</p>
+              <p class="font-semibold text-gray-900">+212 600-000000</p>
+            </a>
+            <a href="mailto:contact@eserman.ma"
+               class="bg-white rounded-xl p-6 shadow-lg border border-gray-100 card-hover group">
+              <div class="bg-ocean w-12 h-12 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                <i data-lucide="mail" class="w-6 h-6 text-white" aria-hidden="true"></i>
+              </div>
+              <p class="text-sm text-gray-500 mb-1">Email</p>
+              <p class="font-semibold text-gray-900">contact@eserman.ma</p>
+            </a>
+            <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100">
+              <div class="bg-cape w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                <i data-lucide="map-pin" class="w-6 h-6 text-white" aria-hidden="true"></i>
+              </div>
+              <p class="text-sm text-gray-500 mb-1">Ubicación</p>
+              <p class="font-semibold text-gray-900">Al Hoceïma, Marruecos</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-lg border border-gray-100">
+              <div class="bg-gold w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                <i data-lucide="clock" class="w-6 h-6 text-white" aria-hidden="true"></i>
+              </div>
+              <p class="text-sm text-gray-500 mb-1">Horario</p>
+              <p class="font-semibold text-gray-900">Lun – Sáb: 6:00 – 20:00</p>
+            </div>
+          </div>
+
+          <div class="bg-gradient-ocean rounded-2xl p-8 text-white text-center">
+            <i data-lucide="message-circle" class="w-16 h-16 mx-auto mb-4 text-gold" aria-hidden="true"></i>
+            <h3 class="font-display font-bold text-2xl mb-2">¿Prefieres WhatsApp?</h3>
+            <p class="text-white/80 mb-6">Escríbenos directamente para una respuesta inmediata</p>
+            <a href="https://wa.me/212600000000"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white font-semibold px-8 py-4 rounded-xl transition-all shadow-lg">
+              <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+              Chatear por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-8">
+          <h3 class="font-display font-bold text-2xl text-gray-900 mb-6">Solicitar Información</h3>
+          <form id="contactForm" class="space-y-6" novalidate>
+            <div class="grid sm:grid-cols-2 gap-6">
+              <div>
+                <label for="cf-name" class="block text-sm font-medium text-gray-700 mb-2">Nombre *</label>
+                <input id="cf-name" type="text" name="name" required
+                       class="w-full h-12 border border-gray-200 rounded-lg px-4 focus:outline-none focus:ring-2 focus:ring-ocean/50"
+                       placeholder="Tu nombre">
+              </div>
+              <div>
+                <label for="cf-restaurant" class="block text-sm font-medium text-gray-700 mb-2">Restaurante/Pescadería</label>
+                <input id="cf-restaurant" type="text" name="restaurant"
+                       class="w-full h-12 border border-gray-200 rounded-lg px-4 focus:outline-none focus:ring-2 focus:ring-ocean/50"
+                       placeholder="Nombre del negocio">
+              </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-6">
+              <div>
+                <label for="cf-phone" class="block text-sm font-medium text-gray-700 mb-2">Teléfono *</label>
+                <input id="cf-phone" type="tel" name="phone" required
+                       class="w-full h-12 border border-gray-200 rounded-lg px-4 focus:outline-none focus:ring-2 focus:ring-ocean/50"
+                       placeholder="+212 600-000000">
+              </div>
+              <div>
+                <label for="cf-email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                <input id="cf-email" type="email" name="email"
+                       class="w-full h-12 border border-gray-200 rounded-lg px-4 focus:outline-none focus:ring-2 focus:ring-ocean/50"
+                       placeholder="tu@email.com">
+              </div>
+            </div>
+            <div>
+              <label for="cf-message" class="block text-sm font-medium text-gray-700 mb-2">Mensaje</label>
+              <textarea id="cf-message" name="message" rows="4"
+                        class="w-full border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-ocean/50 resize-none"
+                        placeholder="¿Qué productos te interesan? ¿Cuántos kg a la semana?"></textarea>
+            </div>
+            <button type="submit" class="w-full h-12 btn-primary flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-5 h-5" aria-hidden="true"></i>
+              Enviar Solicitud por WhatsApp
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =======================================================
+     FOOTER
+======================================================= -->
+<footer class="bg-ocean-dark text-white relative overflow-hidden" role="contentinfo">
+  <div class="absolute inset-0 amazigh-pattern opacity-5" aria-hidden="true"></div>
+  <div class="px-4 sm:px-6 lg:px-8 xl:px-16 relative z-10">
+    <div class="max-w-7xl mx-auto py-16">
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
+
+        <div class="lg:col-span-2">
+          <a href="#inicio" class="flex items-center gap-3 mb-6" aria-label="Inicio ESER-MAN">
+            <div class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center">
+              <i data-lucide="fish" class="w-8 h-8 text-white" aria-hidden="true"></i>
+            </div>
+            <span class="font-display font-bold text-2xl">ESER<span class="text-cape">-</span>MAN</span>
+          </a>
+          <p class="text-white/70 mb-6 max-w-sm">El súper héroe del pescado fresco. Desde Al Hoceïma hasta los restaurantes premium del interior de Marruecos.</p>
+          <div class="space-y-3">
+            <a href="https://wa.me/212600000000" class="flex items-center gap-3 text-white/70 hover:text-gold transition-colors">
+              <i data-lucide="phone" class="w-5 h-5" aria-hidden="true"></i>
+              <span>+212 600-000000</span>
+            </a>
+            <a href="mailto:contact@eserman.ma" class="flex items-center gap-3 text-white/70 hover:text-gold transition-colors">
+              <i data-lucide="mail" class="w-5 h-5" aria-hidden="true"></i>
+              <span>contact@eserman.ma</span>
+            </a>
+          </div>
+        </div>
+
+        <nav aria-label="Productos">
+          <h4 class="font-display font-bold text-lg mb-6">Productos</h4>
+          <ul class="space-y-3">
+            <li><a href="#productos" class="text-white/70 hover:text-gold transition-colors">Pulpo Fresco</a></li>
+            <li><a href="#productos" class="text-white/70 hover:text-gold transition-colors">Calamar Premium</a></li>
+            <li><a href="#productos" class="text-white/70 hover:text-gold transition-colors">Sardina Selecta</a></li>
+            <li><a href="#productos" class="text-white/70 hover:text-gold transition-colors">Lubina & Dorada</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Empresa">
+          <h4 class="font-display font-bold text-lg mb-6">Empresa</h4>
+          <ul class="space-y-3">
+            <li><a href="#nosotros"      class="text-white/70 hover:text-gold transition-colors">Sobre Nosotros</a></li>
+            <li><a href="#proceso"       class="text-white/70 hover:text-gold transition-colors">Nuestro Proceso</a></li>
+            <li><a href="#certificaciones" class="text-white/70 hover:text-gold transition-colors">Certificaciones</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Soporte">
+          <h4 class="font-display font-bold text-lg mb-6">Soporte</h4>
+          <ul class="space-y-3">
+            <li><a href="#contacto" class="text-white/70 hover:text-gold transition-colors">Contacto</a></li>
+            <li>
+              <button onclick="toggleChat()"
+                      class="text-white/70 hover:text-gold transition-colors text-left">
+                Chat con IA
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <!-- Pie de footer -->
+      <div class="py-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-6 mt-12">
+        <div class="flex items-center gap-4">
+          <a href="#" aria-label="Facebook ESER-MAN"
+             class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-600 transition-all">
+            <i data-lucide="facebook" class="w-5 h-5" aria-hidden="true"></i>
+          </a>
+          <a href="#" aria-label="Instagram ESER-MAN"
+             class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pink-600 transition-all">
+            <i data-lucide="instagram" class="w-5 h-5" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/212600000000" aria-label="WhatsApp ESER-MAN"
+             class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-green-500 transition-all">
+            <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+          </a>
+        </div>
+        <div class="text-center md:text-right">
+          <p class="text-white/60 text-sm">© 2026 ESER-MAN Al Hoceïma. Todos los derechos reservados.</p>
+          <p class="text-white/40 text-xs mt-1">Hecho con ❤️ en Al Hoceïma | ⵣ Amazigh Forever</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- =======================================================
+     CARRITO DE COMPRAS (Sidebar)
+======================================================= -->
+<div id="cartOverlay" class="cart-overlay" onclick="toggleCart()" role="presentation" aria-hidden="true"></div>
+
+<aside id="cartSidebar" class="cart-sidebar" role="dialog" aria-modal="true" aria-label="Tu carrito de compras">
+  <!-- Cabecera -->
+  <div class="p-5 border-b flex items-center justify-between bg-gradient-ocean flex-shrink-0">
+    <h2 class="flex items-center gap-2 text-xl font-bold text-white">
+      <i data-lucide="shopping-cart" class="w-6 h-6" aria-hidden="true"></i>
+      Tu Pedido
+      <span id="cartCount" class="text-sm font-normal text-white/80">(0 productos)</span>
+    </h2>
+    <button onclick="toggleCart()" class="text-white/70 hover:text-white transition-colors p-2" aria-label="Cerrar carrito">
+      <i data-lucide="x" class="w-6 h-6" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Lista de ítems (renderizada por cart.js) -->
+  <div id="cartItems" class="flex-1 overflow-y-auto p-4" aria-live="polite">
+    <!-- Estado inicial: vacío -->
+    <div class="flex flex-col items-center justify-center h-full text-center py-16 px-4">
+      <div class="w-20 h-20 bg-gray-100 rounded-full flex items-center justify-center mb-4">
+        <i data-lucide="shopping-cart" class="w-10 h-10 text-gray-300" aria-hidden="true"></i>
+      </div>
+      <p class="text-gray-500 text-lg font-medium mb-1">Tu cesta está vacía</p>
+      <p class="text-gray-400 text-sm mb-6">Añade productos para realizar tu pedido</p>
+      <button onclick="toggleCart()" class="btn-secondary text-sm flex items-center gap-2">
+        Ver Productos
+        <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer del carrito (oculto cuando está vacío) -->
+  <div id="cartFooter" class="border-t p-4 space-y-3 hidden flex-shrink-0">
+    <!-- Renderizado por cart.js → renderCartSidebar() -->
+  </div>
+</aside>
+
+<!-- Botón flotante del carrito -->
+<button onclick="toggleCart()"
+        class="fixed bottom-6 right-6 z-50 bg-cape hover:bg-cape-dark text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
+        aria-label="Abrir carrito de compras">
+  <div class="relative">
+    <i data-lucide="shopping-cart" class="w-6 h-6" aria-hidden="true"></i>
+    <span id="cartBadge"
+          class="absolute -top-2 -right-2 bg-gold text-ocean-dark text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center hidden"
+          aria-live="polite">0</span>
+  </div>
+</button>
+
+
+<!-- =======================================================
+     CHATBOT
+======================================================= -->
+<button onclick="toggleChat()"
+        class="fixed bottom-24 right-6 z-50 bg-ocean hover:bg-ocean-dark text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
+        aria-label="Abrir chat de soporte">
+  <div class="relative">
+    <i data-lucide="message-circle" class="w-6 h-6" aria-hidden="true"></i>
+    <span class="absolute -top-1 -right-1 w-3 h-3 bg-green-400 rounded-full animate-pulse" aria-hidden="true"></span>
+  </div>
+</button>
+
+<div id="chatWindow" class="chat-window hidden" role="dialog" aria-modal="true" aria-label="Chat de soporte ESER-MAN">
+  <!-- Cabecera del chat -->
+  <div class="bg-gradient-ocean p-4 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+        <i data-lucide="bot" class="w-6 h-6 text-white" aria-hidden="true"></i>
+      </div>
+      <div>
+        <h3 class="font-bold text-white">ESER-MAN Assistant</h3>
+        <p class="text-white/70 text-xs">● Siempre en línea</p>
+      </div>
+    </div>
+    <button onclick="toggleChat()" class="text-white/70 hover:text-white p-2" aria-label="Cerrar chat">
+      <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Mensajes -->
+  <div id="chatMessages" class="h-72 overflow-y-auto p-4 space-y-4 bg-gray-50" role="log" aria-live="polite">
+    <!-- Mensaje inicial del bot -->
+    <div class="flex gap-2">
+      <div class="w-8 h-8 rounded-full bg-ocean flex items-center justify-center flex-shrink-0">
+        <i data-lucide="bot" class="w-4 h-4 text-white" aria-hidden="true"></i>
+      </div>
+      <div class="chat-message bot">
+        ¡Hola! Soy el asistente de ESER-MAN 🦈<br><br>
+        Puedo ayudarte con:<br>
+        • Horarios y zonas de entrega<br>
+        • Precios y pedidos<br>
+        • Certificaciones de calidad<br>
+        • Pedido mínimo y envío<br><br>
+        ¿En qué puedo ayudarte?
+      </div>
+    </div>
+  </div>
+
+  <!-- Preguntas rápidas -->
+  <div class="px-4 py-2 bg-white border-t">
+    <p class="text-xs text-gray-500 mb-2">Preguntas frecuentes:</p>
+    <div class="flex flex-wrap gap-2">
+      <button onclick="sendQuickQuestion('¿Horarios de entrega?')"
+              class="text-xs bg-ocean/10 text-ocean hover:bg-ocean hover:text-white px-3 py-1.5 rounded-full transition-colors">
+        ¿Horarios?
+      </button>
+      <button onclick="sendQuickQuestion('¿Pedido mínimo y envío gratis?')"
+              class="text-xs bg-ocean/10 text-ocean hover:bg-ocean hover:text-white px-3 py-1.5 rounded-full transition-colors">
+        ¿Envío gratis?
+      </button>
+      <button onclick="sendQuickQuestion('¿Certificados de calidad?')"
+              class="text-xs bg-ocean/10 text-ocean hover:bg-ocean hover:text-white px-3 py-1.5 rounded-full transition-colors">
+        ¿Certificados?
+      </button>
+      <button onclick="sendQuickQuestion('¿Cómo pago?')"
+              class="text-xs bg-ocean/10 text-ocean hover:bg-ocean hover:text-white px-3 py-1.5 rounded-full transition-colors">
+        ¿Cómo pago?
+      </button>
+    </div>
+  </div>
+
+  <!-- Input de texto -->
+  <div class="p-4 bg-white border-t">
+    <div class="flex gap-2">
+      <label for="chatInput" class="sr-only">Escribe tu mensaje</label>
+      <input type="text" id="chatInput"
+             placeholder="Escribe tu pregunta…"
+             class="flex-1 border border-gray-200 rounded-xl px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-ocean/50">
+      <button onclick="sendMessage()"
+              class="bg-ocean hover:bg-ocean-dark text-white p-2 rounded-xl transition-colors"
+              aria-label="Enviar mensaje">
+        <i data-lucide="send" class="w-5 h-5" aria-hidden="true"></i>
+      </button>
+    </div>
+    <a href="https://wa.me/212600000000"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="mt-3 flex items-center justify-center gap-2 text-sm text-green-600 hover:text-green-700 transition-colors">
+      <i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i>
+      Prefiero hablar por WhatsApp
+    </a>
+  </div>
+</div>
+
+
+<!-- =======================================================
+     MODAL DE PAGO (vista previa RIB — antes de confirmar)
+======================================================= -->
+<div id="paymentModal" class="payment-modal" role="dialog" aria-modal="true" aria-labelledby="paymentModalTitle">
+  <div class="payment-modal-content p-8">
+    <div class="flex items-center justify-between mb-6">
+      <h2 id="paymentModalTitle" class="font-display font-bold text-2xl text-gray-900">
+        Pago por Transferencia
+      </h2>
+      <button onclick="closePaymentModal()" class="text-gray-400 hover:text-gray-600" aria-label="Cerrar modal">
+        <i data-lucide="x" class="w-6 h-6" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Resumen del pedido -->
+    <div class="bg-gray-50 rounded-xl p-4 mb-6">
+      <h3 class="font-semibold text-gray-900 mb-3">Resumen de tu pedido</h3>
+      <div id="paymentOrderSummary" class="space-y-2 text-sm"></div>
+      <div class="border-t pt-2 mt-3 flex justify-between font-bold text-lg">
+        <span>Total:</span>
+        <span id="paymentTotal" class="text-ocean">0 DH</span>
+      </div>
+    </div>
+
+    <!-- RIB bancario -->
+    <div class="rib-card mb-6">
+      <div class="flex items-center gap-2 mb-3">
+        <i data-lucide="landmark" class="w-5 h-5 text-ocean" aria-hidden="true"></i>
+        <span class="font-semibold text-gray-700">Datos Bancarios ESER-MAN</span>
+      </div>
+      <div class="space-y-2 text-sm">
+        <div class="flex justify-between">
+          <span class="text-gray-600">Banco:</span>
+          <span class="font-medium">Attijariwafa Bank</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-gray-600">Titular:</span>
+          <span class="font-medium">ESER-MAN SARL</span>
+        </div>
+        <div class="pt-2">
+          <span class="text-gray-600 block mb-1">Número de cuenta (RIB):</span>
+          <div class="rib-number">007 810 000 123 456 7890 12</div>
+        </div>
+      </div>
+      <button onclick="copyRIB()"
+              class="mt-4 w-full py-2 bg-ocean/10 hover:bg-ocean hover:text-white text-ocean rounded-lg transition-colors flex items-center justify-center gap-2 text-sm">
+        <i data-lucide="copy" class="w-4 h-4" aria-hidden="true"></i>
+        <span id="copyRibText">Copiar RIB</span>
+      </button>
+    </div>
+
+    <!-- Instrucciones -->
+    <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 mb-6">
+      <h4 class="font-semibold text-blue-900 mb-2 flex items-center gap-2 text-sm">
+        <i data-lucide="info" class="w-4 h-4" aria-hidden="true"></i>
+        Instrucciones de pago
+      </h4>
+      <ol class="text-sm text-blue-800 space-y-1.5 list-decimal list-inside">
+        <li>Realiza la transferencia por el monto total indicado</li>
+        <li>Pulsa el botón de abajo para enviar el comprobante</li>
+        <li>Confirma tu dirección y horario de entrega</li>
+        <li>¡Listo! Tu pedido se procesa en &lt; 2 horas ⚡</li>
+      </ol>
+    </div>
+
+    <div class="space-y-3">
+      <!-- Botón principal: confirmar y abrir modal de éxito -->
+      <button onclick="closePaymentModal(); handleTransferOrder();"
+              class="w-full h-12 bg-ocean hover:bg-ocean-dark text-white font-semibold rounded-xl flex items-center justify-center gap-2 transition-all">
+        <i data-lucide="check-circle" class="w-5 h-5" aria-hidden="true"></i>
+        Confirmar Pedido
+      </button>
+      <a id="paymentWaLink"
+         href="https://wa.me/212600000000"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="w-full h-12 bg-green-500 hover:bg-green-600 text-white font-semibold rounded-xl flex items-center justify-center gap-2 transition-all">
+        <i data-lucide="message-circle" class="w-5 h-5" aria-hidden="true"></i>
+        Enviar comprobante por WhatsApp
+      </a>
+      <button onclick="closePaymentModal()"
+              class="w-full py-3 border border-gray-200 rounded-xl text-gray-600 hover:bg-gray-50 transition-colors text-sm">
+        Volver al carrito
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<!-- =======================================================
+     TOAST DE NOTIFICACIÓN
+======================================================= -->
+<div id="toast" class="toast" role="alert" aria-live="assertive">
+  <i data-lucide="check-circle" class="w-6 h-6 text-green-500 flex-shrink-0" aria-hidden="true"></i>
+  <span id="toastMessage">Producto añadido al carrito</span>
+</div>
+
+
+<!-- =======================================================
+     JAVASCRIPT — Orden de carga importa
+     1. cart.js     → datos de productos + lógica del carrito
+     2. payment.js  → modal de éxito + flujo de transferencia
+     3. chatbot.js  → asistente virtual FAQ
+     4. main.js     → navbar, scroll, animaciones
+======================================================= -->
+<script src="assets/js/cart.js"    defer></script>
+<script src="assets/js/payment.js" defer></script>
+<script src="assets/js/chatbot.js" defer></script>
+<script src="assets/js/main.js"    defer></script>
+
+</body>
+</html>
